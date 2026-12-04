@@ -13,6 +13,16 @@ A collection of Java projects I built, from small labs to larger programs, inclu
 - Loads car names and prices from text files into parallel arrays
 - Uses input-validation loops, confirm dialogs, date math for delivery time, and a number-guessing bonus game
 
+### Screenshots
+
+| Welcome message | Income check | Credit score check |
+| --- | --- | --- |
+| ![Welcome dialog](Screenshots/welcome%20photo.png) | ![Income input dialog](Screenshots/income.png) | ![Credit score input dialog](Screenshots/interest%20rate.png) |
+
+Console interaction: choosing a horsepower package, the updated price, and the number-guessing game.
+
+![Terminal output from DreamCar](Screenshots/terminal%20interface.png)
+
 ## Weekly labs and practice
 
 | Folder | Topics |

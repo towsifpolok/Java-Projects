@@ -11,6 +11,16 @@ A multi-phase Java car dealership application.
 | `file1.txt` | Car names read by `Phase3.java` |
 | `file2.txt` | Car prices read by `Phase3.java` |
 
+## Screenshots
+
+| Welcome message | Income check | Credit score check |
+| --- | --- | --- |
+| ![Welcome dialog](../Screenshots/welcome%20photo.png) | ![Income input dialog](../Screenshots/income.png) | ![Credit score input dialog](../Screenshots/interest%20rate.png) |
+
+Console interaction: choosing a horsepower package, the updated price, and the number-guessing game.
+
+![Terminal output from DreamCar](../Screenshots/terminal%20interface.png)
+
 ## Concepts used
 
 - Input validation with `while` loops
