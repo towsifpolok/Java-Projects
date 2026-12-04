@@ -1,0 +1,12 @@
+# Compiled Java classes
+*.class
+
+# Files the programs write when they run
+grocery.txt
+report1.txt
+top100New.txt
+interest*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
